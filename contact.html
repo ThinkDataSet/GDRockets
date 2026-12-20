@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | GD Rockets</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="stars"></div>
+  <div class="stars2"></div>
+  
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🚀</span>
+        <span class="logo-text">GD <span>Rockets</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="rockets.html">Rocket Engines</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>Let’s discuss your mission to orbit</p>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Headquarters</h2>
+          <div class="address-card">
+            <div class="address-icon">📍</div>
+            <div>
+              <h3>GD Rockets</h3>
+              <p>
+                Bhilai Nagar<br>
+                Durg, Chhattisgarh<br>
+                India
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="label">Region</span>
+              <span>Central India — Industrial Heartland</span>
+            </div>
+            <div class="contact-item">
+              <span class="label">Focus</span>
+              <span>Aerospace Manufacturing & Commercial Launch</span>
+            </div>
+            <div class="contact-item">
+              <span class="label">Operations</span>
+              <span>Madhya Pradesh manufacturing + Vindhya plateau launch facilities</span>
+            </div>
+          </div>
+
+          <div class="map-placeholder">
+            <div class="map-overlay">
+              <p>Bhilai Nagar, Durg</p>
+              <p class="map-sub">Chhattisgarh, India</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper">
+          <h2>Send a Message</h2>
+          <form id="contactForm" class="contact-form">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required placeholder="Your name">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required placeholder="you@company.com">
+            </div>
+            <div class="form-group">
+              <label for="organization">Organization</label>
+              <input type="text" id="organization" name="organization" placeholder="Company / Agency">
+            </div>
+            <div class="form-group">
+              <label for="interest">Interest</label>
+              <select id="interest" name="interest">
+                <option value="">Select a vehicle / service</option>
+                <option value="maruti">Maruti — Light (CubeSats / SmallSats)</option>
+                <option value="maruti2">Maruti 2 — Medium Lift</option>
+                <option value="bajrang">Bajrang — Heavy Lift</option>
+                <option value="rideshare">Rideshare / Shared Mission</option>
+                <option value="other">Other / Partnership</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Tell us about your payload, timeline, or partnership idea..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          </form>
+          <div id="formSuccess" class="form-success hidden">
+            <div class="success-icon">✓</div>
+            <h3>Message Received</h3>
+            <p>Thank you for contacting GD Rockets. Our team will respond shortly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="logo-icon">🚀</span> GD Rockets
+      </div>
+      <p>© 2026 GD Rockets. Pioneering sovereign orbital launch infrastructure.</p>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="rockets.html">Rockets</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

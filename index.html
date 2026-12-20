@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GD Rockets | Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="stars"></div>
+  <div class="stars2"></div>
+  
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🚀</span>
+        <span class="logo-text">GD <span>Rockets</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="rockets.html">Rocket Engines</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-content">
+        <h1 class="hero-title">
+          <span class="line">Sovereign</span>
+          <span class="line highlight">Orbital Access</span>
+        </h1>
+        <p class="hero-subtitle">India’s next-generation aerospace manufacturer & commercial launch provider</p>
+        <div class="hero-cta">
+          <a href="rockets.html" class="btn btn-primary">Explore Our Fleet</a>
+          <a href="about.html" class="btn btn-outline">Our Mission</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="rocket-silhouette"></div>
+      </div>
+    </section>
+
+    <!-- Fleet Overview -->
+    <section class="fleet-section">
+      <div class="container">
+        <h2 class="section-title">Our Launch Vehicles</h2>
+        <p class="section-subtitle">From rapid-response microsatellites to heavy-lift deep space missions</p>
+        
+        <div class="fleet-grid">
+          <!-- Maruti -->
+          <article class="rocket-card" data-rocket="maruti">
+            <div class="rocket-card-header">
+              <span class="rocket-badge light">Light</span>
+              <h3>Maruti</h3>
+              <p class="rocket-class">Light Orbital Vehicle</p>
+            </div>
+            <div class="rocket-specs">
+              <div class="spec">
+                <span class="spec-value">500 kg</span>
+                <span class="spec-label">Payload to LEO</span>
+              </div>
+              <div class="spec">
+                <span class="spec-value">2-Stage</span>
+                <span class="spec-label">Solid / Liquid Hybrid</span>
+              </div>
+            </div>
+            <p class="rocket-desc">Rapid-response deployment for CubeSats & SmallSats within 72 hours.</p>
+            <a href="rockets.html#maruti" class="btn btn-sm">View Details</a>
+          </article>
+
+          <!-- Maruti 2 -->
+          <article class="rocket-card featured" data-rocket="maruti2">
+            <div class="rocket-card-header">
+              <span class="rocket-badge medium">Medium</span>
+              <h3>Maruti 2</h3>
+              <p class="rocket-class">Medium Lift Vehicle</p>
+            </div>
+            <div class="rocket-specs">
+              <div class="spec">
+                <span class="spec-value">2,500 kg</span>
+                <span class="spec-label">Payload to LEO</span>
+              </div>
+              <div class="spec">
+                <span class="spec-value">2-Stage</span>
+                <span class="spec-label">Semi-Cryogenic</span>
+              </div>
+            </div>
+            <p class="rocket-desc">Reusable first stage designed for autonomous vertical ocean landing.</p>
+            <a href="rockets.html#maruti2" class="btn btn-sm">View Details</a>
+          </article>
+
+          <!-- Bajrang -->
+          <article class="rocket-card" data-rocket="bajrang">
+            <div class="rocket-card-header">
+              <span class="rocket-badge heavy">Heavy</span>
+              <h3>Bajrang</h3>
+              <p class="rocket-class">Heavy Lift Flagship</p>
+            </div>
+            <div class="rocket-specs">
+              <div class="spec">
+                <span class="spec-value">12,000 kg</span>
+                <span class="spec-label">Payload to LEO</span>
+              </div>
+              <div class="spec">
+                <span class="spec-value">3-Stage</span>
+                <span class="spec-label">Cryogenic + Boosters</span>
+              </div>
+            </div>
+            <p class="rocket-desc">Optimized for lunar transfer orbits, geostationary payloads, and deep space probes.</p>
+            <a href="rockets.html#bajrang" class="btn btn-sm">View Details</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="stats-section">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <span class="stat-number" data-target="72">0</span>
+          <span class="stat-suffix">hrs</span>
+          <p>Rapid Launch Window</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="3">0</span>
+          <span class="stat-suffix"></span>
+          <p>Launch Vehicle Families</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="15000">0</span>
+          <span class="stat-suffix">+</span>
+          <p>kg Combined Payload Capacity</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="100">0</span>
+          <span class="stat-suffix">%</span>
+          <p>Indigenous Design</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <h2>Ready to reach orbit?</h2>
+        <p>Partner with GD Rockets for reliable, cost-effective access to space.</p>
+        <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="logo-icon">🚀</span> GD Rockets
+      </div>
+      <p>© 2026 GD Rockets. Pioneering sovereign orbital launch infrastructure.</p>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="rockets.html">Rockets</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
